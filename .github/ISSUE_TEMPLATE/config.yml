@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/NoctaireLabs/.github/blob/main/SECURITY.md
+    about: Please report security problems privately, never in a public issue.
+  - name: Noctaire Labs
+    url: https://noctairelabs.org
+    about: Questions about the company or its products.
