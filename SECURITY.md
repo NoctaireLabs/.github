@@ -27,7 +27,7 @@ do not degrade the service for others, and give us reasonable time to fix the is
 
 ## Scope
 
-In scope: [inkbound.chat](https://inkbound.chat), [noctairelabs.org](https://noctairelabs.org)
+In scope: [noctairelabs.org](https://noctairelabs.org)
 and every public repository under [github.com/NoctaireLabs](https://github.com/NoctaireLabs).
 
 Out of scope: denial of service, spam or social engineering, and issues in third-party services we use,

@@ -4,15 +4,12 @@ A small software company that builds its own products and does not fund them wit
 No ads, no trackers, and nothing to consent to.
 
 Anyone can write a line like that, so we try to make each one checkable.
-[Our principles](https://noctairelabs.org/principles) list seven commitments, and six of them come with a command you can run to confirm it yourself.
-The seventh is marked as a promise, because that is all it is.
+Our [principles](https://noctairelabs.org/principles) say what we commit to.
 
 ### What we ship
 
-- **[Inkbound](https://inkbound.chat)**: an AI roleplay app where characters stay consistent and remember what happened across long sessions.
-  Its Content Security Policy allows scripts only from our own origin, so an ad network could not load even if someone added the code:
-  `curl -sI https://inkbound.chat | grep content-security-policy`
-- **[noctairelabs.org](https://noctairelabs.org)**: the company site. No JavaScript at all, enforced by `script-src 'none'` in its headers.
+- **[noctairelabs.org](https://noctairelabs.org)**: the company site. It runs no JavaScript at all, and its headers make the browser enforce that:
+  `curl -sI https://noctairelabs.org | grep -i content-security-policy` shows `script-src 'none'`.
 
 Most of our code is private today. When we open a project, it comes here.
 
